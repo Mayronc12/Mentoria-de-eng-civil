@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor de Carreiras IA - Engenharia Civil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="avatar">IA</div>
+      <div class="header-info">
+        <h1>Mentor de Carreiras IA</h1>
+        <p>Especialidade: Engenharia Civil • Online</p>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message bot-message">
+        Olá! Eu sou seu <strong>Mentor de Carreiras com IA</strong>. 🤖🏗️<br><br>
+        Estou aqui para te ajudar a explorar tudo sobre <strong>Engenharia Civil</strong>. Clique em um dos tópicos abaixo ou digite sua dúvida:
+      </div>
+    </div>
+
+    <div class="quick-options">
+      <button class="option-btn" onclick="selecionarTopico('area')">1. Área de atuação</button>
+      <button class="option-btn" onclick="selecionarTopico('atividades')">2. Principais atividades</button>
+      <button class="option-btn" onclick="selecionarTopico('habilidades')">3. Habilidades necessárias</button>
+      <button class="option-btn" onclick="selecionarTopico('formacao')">4. Formação e cursos</button>
+      <button class="option-btn" onclick="selecionarTopico('mercado')">5. Mercado de trabalho</button>
+    </div>
+
+    <div class="chat-input-area">
+      <input type="text" id="userInput" placeholder="Pergunte sobre Engenharia Civil..." onkeypress="verificarEnter(event)">
+      <button onclick="enviarMensagem()">Enviar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
